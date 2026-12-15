@@ -7,6 +7,16 @@ os.environ["SDL_RENDER_DRIVER"] = "opengl"
 
 import sdl3
 
+class UIElement:
+    x = 0
+    y = 0
+    w = 0
+    h = 0
+    #name, drawfunc
+    children = []
+    def __init__(self, name, drawfunc):
+        self.name = name
+        self.drawfunc = drawfunc
 
 def main() -> int:
     if not sdl3.SDL_Init(sdl3.SDL_INIT_VIDEO):
