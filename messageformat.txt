@@ -1,0 +1,18 @@
+outside: from, to, time, b64, pad pos, m. no 
+inside: message_content, attachments
+outside:
+{
+	"from":, -> USER ID
+	"to":, -> OUR USER ID
+	"time":, -> UNIX TIMESTAMP
+	"pad_position": -> OFFSET (IN BYTES) IN SENDER'S PAD
+	"message_number":, -> FROM THE SENDER; OUR MESSAGES ARE NUMBERED SEPARATELY
+	"message": -> BASE64 ENCODED XOR'D DATA OF INSIDE
+}
+
+inside:
+{
+	"message_content",
+	"attachments", [], -> ARRAY OF BASE64 ENCODED IMAGES/DATA
+	
+}
