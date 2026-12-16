@@ -6,3 +6,4 @@
 .idea/
 #might just be a linux thing
 __pycache__
+/stuffhere
