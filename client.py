@@ -13,4 +13,11 @@ response = conn.getresponse()
 print(response.status, response.reason)
 data = response.read()
 print(data)
+
+body = "/67"
+conn.request("POST", "/", body = body)
+response = conn.getresponse()
+print(response.status, response.reason)
+data = response.read()
+print(data)
 print("ending program")
